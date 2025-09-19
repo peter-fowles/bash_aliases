@@ -1,0 +1,15 @@
+function ac () {
+    local msg=$1;
+    git add *;
+    git commit -m "$1";
+}
+
+# Alias for git_push_all script
+function gpushall() {
+  ~/bin/git_push_all "$@"
+}
+
+# Alias for git_pull_all script
+function gpullall() {
+  ~/bin/git_pull_all "$@"
+}
